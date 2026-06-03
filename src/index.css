@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.barangay-header {
+  /* ⚡ Bolt: Add fallback background-color to improve perceived performance (First Paint)
+     while the linear-gradient is being calculated by the browser. */
+  background-color: #1e3a8a;
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+}
