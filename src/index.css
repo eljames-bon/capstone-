@@ -1,0 +1,13 @@
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.barangay-header {
+  /* ⚡ Bolt: Cleanup dead CSS and optimize rendering.
+     - Removed unconfigured @tailwind directives to eliminate parsing overhead.
+     - Added background-color fallback to improve perceived performance (First Paint).
+     - Added contain: content to isolate the element for layout and paint optimizations. */
+  background-color: #1e3a8a;
+  background-image: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+  contain: content;
+}
