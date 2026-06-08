@@ -1,0 +1,11 @@
+:root {
+  /* ⚡ Bolt: Improve initial render by matching user preference immediately. */
+  color-scheme: light dark;
+}
+
+body {
+  /* ⚡ Bolt: Use a robust system font stack to avoid layout shifts (CLS) and eliminate font download overhead. */
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
