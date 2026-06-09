@@ -1,0 +1,26 @@
+:root {
+  /* ⚡ Bolt: Optimize rendering stability and initial paint.
+     - color-scheme: improves initial render by matching user preference.
+     - scrollbar-gutter: prevents layout shifts (CLS) when content length changes. */
+  color-scheme: light dark;
+  scrollbar-gutter: stable;
+}
+
+html {
+  /* ⚡ Bolt: Disable mobile font boosting for consistent and predictable rendering performance. */
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  /* ⚡ Bolt: Use a system font stack to eliminate font download overhead and layout shifts (CLS). */
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.barangay-header {
+  /* ⚡ Bolt: Use background-image for the gradient to prevent the background shorthand
+     from resetting the fallback background-color.
+     Also added contain: content to isolate the element for layout and paint optimizations. */
+  background-color: #1e3a8a;
+  background-image: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+  contain: content;
+}
