@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolt Performance - Built with AI Studio</title>
+    <!-- ⚡ Bolt: Preconnect to image assets domain to reduce connection setup time (DNS, TCP, TLS). -->
+    <link rel="preconnect" href="https://github.com">
+    <link rel="preconnect" href="https://github-production-user-asset-6210df.s3.amazonaws.com">
+    <style>
+:root {
+  /* ⚡ Bolt: Optimize rendering stability and initial paint.
+     - color-scheme: improves initial render by matching user preference.
+     - scrollbar-gutter: prevents layout shifts (CLS) when content length changes. */
+  color-scheme: light dark;
+  scrollbar-gutter: stable;
+}
+
+html {
+  /* ⚡ Bolt: Disable mobile font boosting for consistent and predictable rendering performance. */
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  /* ⚡ Bolt: Use a comprehensive system font stack to eliminate font download overhead and layout shifts (CLS).
+     Includes BlinkMacSystemFont for older macOS and emoji fallbacks to prevent system-wide font searches. */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+  /* ⚡ Bolt: Disable font synthesis to improve rendering performance and predictability.
+     Prevents the browser from computationally generating bold or italic styles. */
+  font-synthesis: none;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.hero-header {
+  /* ⚡ Bolt: Use background-image for the gradient to prevent the background shorthand
+     from resetting the fallback background-color.
+     - contain: content: isolates the element for layout and paint optimizations.
+     - overflow: clip: reduces layout overhead by avoiding scroll container creation. */
+  background-color: #1e3a8a;
+  background-image: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+  contain: content;
+  overflow: clip;
+}
+
+main {
+  /* ⚡ Bolt: optimize rendering isolation.
+     - content-visibility: auto: skips rendering of off-screen content, significantly improving page load and scroll performance.
+     - contain-intrinsic-size: provides a placeholder size for the element before it's rendered to prevent layout shifts. */
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 500px;
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.banner-img {
+  /* ⚡ Bolt: Aspect ratio prevents layout shifts as the image loads. */
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1200 / 475;
+  display: block;
+}
+    </style>
+</head>
+<body>
+    <header class="hero-header">
+        <!-- ⚡ Bolt: Fixed mismatched header tags from <h1></h2> to <h1></h1> -->
+        <h1>Built with AI Studio</h1>
+        <p>The fastest path from prompt to production with Gemini.</p>
+    </header>
+    <main>
+        <!-- ⚡ Bolt: Optimize LCP and prevent CLS.
+             - fetchpriority="high": tells the browser this image is critical.
+             - decoding="async": offloads image decoding to a background thread.
+             - width/height & class: sets aspect-ratio to reserve space and avoid layout shifts. -->
+        <img class="banner-img" width="1200" height="475" alt="Built with AI Studio Banner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" fetchpriority="high" decoding="async" />
+
+        <section style="margin-top: 2rem;">
+            <h2>Performance Optimized</h2>
+            <p>This application is optimized for speed and efficiency using several techniques:</p>
+            <ul>
+                <li><strong>Connection Prewarming</strong>: Uses <code>preconnect</code> hints for critical assets.</li>
+                <li><strong>Rendering Isolation</strong>: Uses <code>content-visibility: auto</code> to skip rendering of off-screen content.</li>
+                <li><strong>Layout Stability</strong>: Uses <code>aspect-ratio</code> and <code>scrollbar-gutter</code> to prevent Cumulative Layout Shift (CLS).</li>
+                <li><strong>System Font Stack</strong>: Eliminates font download overhead and system-wide font searches.</li>
+                <li><strong>Font Synthesis Disabled</strong>: Prevents unnecessary browser computation for bold/italic styles.</li>
+            </ul>
+            <a href="https://aistudio.google.com/apps" style="display: inline-block; margin-top: 1rem; padding: 0.5rem 1rem; background: #1e3a8a; color: white; text-decoration: none; border-radius: 4px;">Start building</a>
+        </section>
+    </main>
+</body>
+</html>
