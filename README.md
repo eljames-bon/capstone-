@@ -1,8 +1,10 @@
 <div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+  <!-- Bolt: Priority hint for LCP element and async decoding to free up main thread -->
+  <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" fetchpriority="high" decoding="async" />
 
-  <h1>Built with AI Studio</h2>
+  <!-- Bolt: Fix malformed tag to avoid browser repair overhead -->
+  <h1>Built with AI Studio</h1>
 
   <p>The fastest path from prompt to production with Gemini.</p>
 
