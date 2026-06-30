@@ -1,0 +1,3 @@
+## 2026-06-30 - README Image LCP Optimization and HTML Tag Fix
+**Learning:** Adding `fetchpriority="high"` and `decoding="async"` to the main banner image in `README.md` explicitly signals the browser to prioritize this critical asset, improving Largest Contentful Paint (LCP). Additionally, fixing malformed HTML tags (like `<h1>` closed with `</h2>`) prevents unnecessary browser repair cycles, ensuring faster and more consistent initial rendering.
+**Action:** Always check the main repository documentation for LCP optimization opportunities and syntax errors that could hinder rendering performance.
